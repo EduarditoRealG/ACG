@@ -1,0 +1,50 @@
+# Visual Studio temporary files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Build outputs - doar executabilele și fișierele temporare
+[Dd]ebug/*.exe
+[Dd]ebug/*.ilk
+[Dd]ebug/*.pdb
+[Rr]elease/*.exe
+[Rr]elease/*.ilk
+[Rr]elease/*.pdb
+
+# Intermediate build files
+[Dd]ebug/*.obj
+[Dd]ebug/*.log
+[Dd]ebug/*.tlog
+[Rr]elease/*.obj
+[Rr]elease/*.log
+[Rr]elease/*.tlog
+
+# obj folder (intermediate files)
+[Oo]bj/
+x64/
+x86/
+
+# IntelliSense database
+*.VC.db
+*.VC.VC.opendb
+*.opendb
+
+# User-specific files
+*.vcxproj.user
+
+# Environment variables
+*.env
+
+# Build logs
+*.log
+
+# Backup files
+*.bak
+*~
+~$*
+
+# OS generated files
+.DS_Store
+Thumbs.db
